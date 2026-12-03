@@ -329,7 +329,7 @@ GEM
     protocol-url (0.19.0)
     protocol-websocket (0.21.2)
       protocol-http (~> 0.2)
-    psych (5.5.0)
+    psych (5.5.1)
       date
       stringio
     public_suffix (7.1.0)
@@ -521,7 +521,7 @@ DEPENDENCIES
   lograge (= 0.16.0)
   newrelic_rpm (= 10.9.1)
   nokogiri (>= 1.6.7.2)
-  psych (= 5.5.0)
+  psych (= 5.5.1)
   rails (= 8.1.4.1)
   rails-html-sanitizer (= 1.7.2)
   redcarpet (= 3.6.1)
