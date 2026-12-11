@@ -283,7 +283,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    newrelic_rpm (10.9.1)
+    newrelic_rpm (10.10.0)
       logger
     nio4r (2.7.5)
     nokogiri (1.19.7)
@@ -519,7 +519,7 @@ DEPENDENCIES
   jquery-rails (= 4.6.1)
   kaminari (= 1.3.3)
   lograge (= 0.16.0)
-  newrelic_rpm (= 10.9.1)
+  newrelic_rpm (= 10.10.0)
   nokogiri (>= 1.6.7.2)
   psych (= 5.5.1)
   rails (= 8.1.4.1)
