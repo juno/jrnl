@@ -329,7 +329,7 @@ GEM
     protocol-url (0.19.0)
     protocol-websocket (0.21.2)
       protocol-http (~> 0.2)
-    psych (5.5.3)
+    psych (5.5.4)
       date
       stringio
     public_suffix (7.1.0)
@@ -477,7 +477,7 @@ GEM
     sqlite3 (2.10.2-x86_64-darwin)
     sqlite3 (2.10.2-x86_64-linux-gnu)
     string-format (0.2.0)
-    stringio (3.2.0)
+    stringio (3.2.1)
     thor (1.5.0)
     tilt (2.7.0)
     timeout (0.6.1)
@@ -521,7 +521,7 @@ DEPENDENCIES
   lograge (= 0.16.0)
   newrelic_rpm (= 10.10.0)
   nokogiri (>= 1.6.7.2)
-  psych (= 5.5.3)
+  psych (= 5.5.4)
   rails (= 8.1.4.1)
   rails-html-sanitizer (= 1.7.2)
   redcarpet (= 3.6.1)
