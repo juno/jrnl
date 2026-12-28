@@ -21,7 +21,7 @@ gem "sqlite3"
 gem "uglifier", "4.2.1"
 
 group :development, :test do
-  gem "rspec-rails", "~> 8.1.0"
+  gem "rspec-rails", "~> 8.1.2"
   gem "rubocop"
   gem "rubocop-performance"
   gem "rubocop-rails"
@@ -34,6 +34,6 @@ group :test do
   gem "factory_bot_rails", "~> 6.5.1"
   gem "rspec_junit_formatter", "0.8.0"
   gem "shoulda-matchers", "~> 8.0.1"
-  gem "simplecov", "~> 1.3.2", require: false
+  gem "simplecov", "~> 1.3.3", require: false
   gem "simplecov-rcov", "~> 0.3.7", require: false
 end
