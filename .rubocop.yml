@@ -16,7 +16,7 @@ AllCops:
     - 'db/**/*'
     - 'vendor/**/*'
   NewCops: enable
-  TargetRubyVersion: 4.0
+  TargetRubyVersion: 4.1
   TargetRailsVersion: 8.1
   CacheRootDirectory: './tmp/cache'
 
