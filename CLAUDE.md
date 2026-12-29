@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-個人ブログアプリケーション。Ruby on Rails 8.1, Ruby 4.0.1, PostgreSQL。アプリケーションサーバーは Puma。
+個人ブログアプリケーション。Ruby on Rails 8.1, Ruby 4.1.0, SQLite。アプリケーションサーバーは Puma。
 
 ## Common Commands
 
@@ -64,5 +64,5 @@ RSpec + FactoryBot + Capybara + Shoulda::Matchers。SimpleCovでカバレッジ�
 ## CI
 
 GitHub Actions で push to main / PR 時に実行:
-1. PostgreSQL起動 → `db:schema:load` → `zeitwerk:check` → `bin/rake` → `assets:precompile`
+1. SQLite3インストール → `db:schema:load` → `zeitwerk:check` → `bin/rake` → `assets:precompile`
 2. PR時は reviewdog + RuboCop でPRチェックにアノテーションを追加
